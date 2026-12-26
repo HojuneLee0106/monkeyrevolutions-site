@@ -234,7 +234,7 @@ ul, ol { list-style: none; }
 .pillar svg, .tile svg { width: 46px; height: 46px; fill: none; stroke: var(--gold3); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .pillar h3 { margin-top: 20px; font-size: 22px; font-weight: 900; color: #fffaf0; }
 .pillar p { margin-top: 10px; color: var(--mute); font-size: 15.500px; }
-.facts { display: grid; grid-template-columns: repeat(2, 1fr); margin-top: 28px; border: 1px solid var(--line); border-radius: 4px; background: rgba(6, 14, 9, .4); }
+.facts { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 28px; border: 1px solid var(--line); border-radius: 4px; background: rgba(6, 14, 9, .4); }
 .facts li { padding: 24px 10px; text-align: center; }
 .facts li + li { border-left: 1px solid var(--line); }
 .facts b { display: block; font-family: var(--latin); font-size: clamp(30px, 3.600vw, 46px); line-height: 1; font-weight: 900; background: linear-gradient(180deg, var(--gold1), var(--gold5)); -webkit-background-clip: text; background-clip: text; color: transparent; }
